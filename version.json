@@ -1,0 +1,10 @@
+{
+  "version": "1.2.4",
+  "build": 13,
+  "releasedAt": "2026-12-26",
+  "sizeMb": 24.5,
+  "apkUrl": "https://github.com/<你的GitHub用户名>/CarRoom-update/releases/download/v1.2.4/CAR_ROOM-v1.2.4.apk",
+  "changelog": [
+    "当前线上稳定版本"
+  ]
+}
